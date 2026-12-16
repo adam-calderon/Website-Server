@@ -10,7 +10,7 @@ headless: true
 weight: 90
 
 title: Publications
-subtitle: ''
+subtitle: 'Selected papers. 12 peer-reviewed papers (10 first author) in total; full list on [Google Scholar](https://scholar.google.com/citations?user=Up32aU4AAAAJ&hl=en).'
 
 content:
   # Page type to display. E.g. post, talk, publication...

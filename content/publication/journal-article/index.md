@@ -30,7 +30,7 @@ summary: There has been a marked increase of network studies of Major Depressive
 title: "Networks of major depressive disorder: A systematic review"
 url_code: "Script for robust network.R"
 url_dataset: "edgelist_robust.csv"
-url_pdf: "https://reader.elsevier.com/reader/sd/pii/S027273582100043X?token=9C38716C49CC88E84B72202EFBCD9F69C40945B577738D43B4784720706EBC0E13ED345B2D2BD02DC8FE35FCE64213BD&originRegion=eu-west-1&originCreation=20210615154139"
+url_pdf: "https://doi.org/10.1016/j.cpr.2021.102000"
 url_poster: ""
 url_project: ""
 url_slides: ""

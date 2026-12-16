@@ -15,20 +15,16 @@ font_size: L
 site_type: Person
 local_business_type: ''
 org_name: ''
-description: 'Researcher at Penn State University'
-twitter: 'adm_calderon'
+description: 'Ph.D. candidate at Penn State building statistical and machine learning models'
+twitter: ''
 
 # Contact (edit or remove options as required)
 
 email: afc6160@psu.edu
 contact_links:
-  - icon: twitter
-    icon_pack: fab
-    name: Follow me on Twitter
-    link: 'https://twitter.com/adm_calderon'
   - icon: linkedin
     icon_pack: fab
-    name: Follow me on LinkedIN
+    name: Connect on LinkedIn
     link: https://www.linkedin.com/in/admcalderon
 address:
   street: 337 Moore Building, Penn State University 

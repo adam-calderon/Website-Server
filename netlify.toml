@@ -19,3 +19,9 @@
   package = "netlify-plugin-hugo-cache-resources"
   [plugins.inputs]
     debug = true
+
+# Old CV link now points to the current resume
+[[redirects]]
+  from = "/uploads/Adam_Calderon_CV.pdf"
+  to = "/uploads/Adam_Calderon_Resume.pdf"
+  status = 301
